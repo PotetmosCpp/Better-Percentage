@@ -1,3 +1,6 @@
+# v2.0.4
+* made it so that 0 decimals gives you 0 decimals 🤯
+
 # v2.0.3
 * changed progressbar update hook priority to late, making the mod compatible with mods such as QOLMod and Eclipse
 
