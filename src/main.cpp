@@ -60,8 +60,7 @@ class $modify(PlayLayer) {
 		auto seperatorsWithSpacing = Mod::get()->getSettingValue<bool>("seperators-with-spacing");
 
 		auto formatNumber = [decimals](double value) {
-			return geode::utils::numToString(value, decimals);	// probably does the same idk
-			//return fmt::format("{:.{}f}", value, decimals);
+		    return decimals == 0 ? geode::utils::numToString(floor(value)) : geode::utils::numToString(value, decimals);
 		};
 
 		auto addSpaces = [seperatorsWithSpacing](std::string string) {
